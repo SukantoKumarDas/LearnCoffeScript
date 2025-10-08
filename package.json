@@ -1,0 +1,25 @@
+{
+  "name": "LearnCoffeScript",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "coffee --compile --output dist src",
+    "watch": "coffee --compile --output dist --watch src",
+    "start": "node dist/*"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SukantoKumarDas/LearnCoffeScript.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/SukantoKumarDas/LearnCoffeScript/issues"
+  },
+  "homepage": "https://github.com/SukantoKumarDas/LearnCoffeScript#readme",
+  "devDependencies": {
+    "coffeescript": "^2.7.0"
+  }
+}
